@@ -2,34 +2,34 @@
 class Co < Formula
   desc "Copilot workflow command-line tool"
   homepage "https://github.com/colbylwilliams/homebrew-tap"
-  version "0.1.33"
+  version "0.1.36"
   license "MIT"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:ba68dd12e0ce96cf48cddb21d75b5580ec7118d858399a87bae112ec8686d32b",
+      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:36713984561eaae968e2b5ce054cb36e0e0d16e090df9a714246e28d655f005f",
           using: CurlGitHubPackagesDownloadStrategy
-      sha256 "ba68dd12e0ce96cf48cddb21d75b5580ec7118d858399a87bae112ec8686d32b"
+      sha256 "36713984561eaae968e2b5ce054cb36e0e0d16e090df9a714246e28d655f005f"
     end
     on_intel do
-      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:81e33e81112af698efca7025aace53b7625b1fcd5849e3018d6fad3b216f4a30",
+      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:302dd9eff4cc258ca31841889dfaa5c52256dab2ee3d7dd888a543dd5178bf34",
           using: CurlGitHubPackagesDownloadStrategy
-      sha256 "81e33e81112af698efca7025aace53b7625b1fcd5849e3018d6fad3b216f4a30"
+      sha256 "302dd9eff4cc258ca31841889dfaa5c52256dab2ee3d7dd888a543dd5178bf34"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:a18a2c881d28368ac5d25fb8f6f157203238e9b53457c2a69684a692bf747de0",
+      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:fdafcb07b318085725d901f901436ca800b0e64262f10c4a2f20b20b13ff5f9b",
           using: CurlGitHubPackagesDownloadStrategy
-      sha256 "a18a2c881d28368ac5d25fb8f6f157203238e9b53457c2a69684a692bf747de0"
+      sha256 "fdafcb07b318085725d901f901436ca800b0e64262f10c4a2f20b20b13ff5f9b"
     end
     on_intel do
-      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:6685f21e6c2c72becb95c18f5d72af1c8c5ef59a108f6365a7b96a62b007035e",
+      url "https://ghcr.io/v2/colbylwilliams/co/cli/blobs/sha256:99abfca33b3fbf62a399ce70c08fde45975cf83e82a20d039797d7eaa29d3d5f",
           using: CurlGitHubPackagesDownloadStrategy
-      sha256 "6685f21e6c2c72becb95c18f5d72af1c8c5ef59a108f6365a7b96a62b007035e"
+      sha256 "99abfca33b3fbf62a399ce70c08fde45975cf83e82a20d039797d7eaa29d3d5f"
     end
   end
 
